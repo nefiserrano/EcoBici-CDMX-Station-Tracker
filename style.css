@@ -1,0 +1,46 @@
+html, body {
+    padding: 0;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden; 
+}
+
+#viewDiv {
+    height: 600px;    
+    width: 80%;    
+    max-width: 1000px;  
+    margin: 40px auto; 
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+}
+
+#header {
+    position: relative;
+    top: 0;
+    left: 0;
+    margin: 20px auto;  
+    width: fit-content;
+    text-align: center;
+    z-index: 10;
+    background: white;
+    padding: 12px 24px;
+    box-shadow: none;
+    border-left: none;
+    border-bottom: 4px solid #ce2220;
+}
+
+#header h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #222;
+    letter-spacing: -0.5px;
+}
+
+#header p {
+    margin: 4px 0 0 0;
+    font-size: 0.85rem;
+    color: #555;
+    font-weight: 500;
+}
